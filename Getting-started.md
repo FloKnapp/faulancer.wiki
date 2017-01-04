@@ -3,16 +3,16 @@ For an easier kickstart i´d like to show you the preferred structure.
 + app
   + app
     + Controller
-      + WebsiteController.php
+      + WebsiteController.php (Let´s start with the main action)
     + Entity
-      + UserEntity.php
+      + UserEntity.php (example)
     + Service
       + Factory
-        + UserServiceFactory.php
-      + UserService.php
+        + UserServiceFactory.php (example)
+      + UserService.php (example)
   + cache
   + public
-    + index.php
+    + index.php (mandatory)
   + translation
-    + translation.php
+    + translation.php (example)
   + vendor (should already exist)
