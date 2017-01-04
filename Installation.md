@@ -1,4 +1,5 @@
 Create a new folder where your future application should live. For example:
+
 `/var/www/vhosts $> mkdir app`
 
 Then change to this directory and install the dependencies via composer:
