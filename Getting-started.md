@@ -1,6 +1,6 @@
 For an easier kickstart i´d like to show you the preferred structure.
 
-+ app
++ faulancer
   + app
     + Controller
       + WebsiteController.php (Let´s start with the main action)
